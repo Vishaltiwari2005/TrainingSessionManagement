@@ -1,0 +1,543 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionOverrides>
+        <actionName>Accept</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Accept</actionName>
+        <formFactor>Large</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Accept</actionName>
+        <formFactor>Small</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>CancelEdit</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>CancelEdit</actionName>
+        <formFactor>Large</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>CancelEdit</actionName>
+        <formFactor>Small</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Clone</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Clone</actionName>
+        <formFactor>Large</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Clone</actionName>
+        <formFactor>Small</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Delete</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Delete</actionName>
+        <formFactor>Large</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Delete</actionName>
+        <formFactor>Small</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Edit</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Edit</actionName>
+        <formFactor>Large</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Edit</actionName>
+        <formFactor>Small</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>List</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>List</actionName>
+        <formFactor>Large</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>List</actionName>
+        <formFactor>Small</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>New</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>New</actionName>
+        <formFactor>Large</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>New</actionName>
+        <formFactor>Small</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>SaveEdit</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>SaveEdit</actionName>
+        <formFactor>Large</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>SaveEdit</actionName>
+        <formFactor>Small</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Tab</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Tab</actionName>
+        <formFactor>Large</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>Tab</actionName>
+        <formFactor>Small</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>View</actionName>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>View</actionName>
+        <formFactor>Large</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <actionOverrides>
+        <actionName>View</actionName>
+        <formFactor>Small</formFactor>
+        <type>Default</type>
+    </actionOverrides>
+    <allowInChatterGroups>false</allowInChatterGroups>
+    <compactLayoutAssignment>SYSTEM</compactLayoutAssignment>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <description>Name of the Training Session</description>
+    <enableActivities>false</enableActivities>
+    <enableBulkApi>true</enableBulkApi>
+    <enableFeeds>false</enableFeeds>
+    <enableHistory>false</enableHistory>
+    <enableLicensing>false</enableLicensing>
+    <enableReports>false</enableReports>
+    <enableSearch>false</enableSearch>
+    <enableSharing>true</enableSharing>
+    <enableStreamingApi>true</enableStreamingApi>
+    <externalSharingModel>Private</externalSharingModel>
+    <fieldSets>
+        <fullName>Training_Session_Name</fullName>
+        <description>Name of the Training Session</description>
+        <label>Training Session  Name</label>
+    </fieldSets>
+    <fields>
+        <fullName>Average_Session_Feedback__c</fullName>
+        <description>Average of Feedback_Rating_Sum__c to Feedback_Record_count__</description>
+        <externalId>false</externalId>
+        <formula>((Feedback_Rating_Sum__c)+(Feedback_Record_count__c))/2</formula>
+        <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+        <label>Average Session  Feedback</label>
+        <precision>18</precision>
+        <required>false</required>
+        <scale>2</scale>
+        <trackTrending>false</trackTrending>
+        <type>Number</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>Description__c</fullName>
+        <description>This will store the details about the training session.</description>
+        <externalId>false</externalId>
+        <label>Description</label>
+        <length>32768</length>
+        <trackTrending>false</trackTrending>
+        <type>Html</type>
+        <visibleLines>25</visibleLines>
+    </fields>
+    <fields>
+        <fullName>Feedback_Rating_Sum__c</fullName>
+        <description>Sum of total Feedback rating related to the session</description>
+        <externalId>false</externalId>
+        <label>Feedback Rating  Sum</label>
+        <summarizedField>feedback__c.Rating__c</summarizedField>
+        <summaryForeignKey>feedback__c.Training_Session__c</summaryForeignKey>
+        <summaryOperation>sum</summaryOperation>
+        <trackTrending>false</trackTrending>
+        <type>Summary</type>
+    </fields>
+    <fields>
+        <fullName>Feedback_Record_count__c</fullName>
+        <description>Count Total Feedback related to session</description>
+        <externalId>false</externalId>
+        <label>Feedback  Record count</label>
+        <summaryForeignKey>feedback__c.Training_Session__c</summaryForeignKey>
+        <summaryOperation>count</summaryOperation>
+        <trackTrending>false</trackTrending>
+        <type>Summary</type>
+    </fields>
+    <fields>
+        <fullName>Location__c</fullName>
+        <description>If Session is Offline then location of the Session.</description>
+        <externalId>false</externalId>
+        <label>Location</label>
+        <length>50</length>
+        <required>false</required>
+        <trackTrending>false</trackTrending>
+        <type>Text</type>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>Session_Category__c</fullName>
+        <description>To show Training category. (add in both Webinar and Workshop Page Layout)</description>
+        <externalId>false</externalId>
+        <label>Session  Category</label>
+        <required>false</required>
+        <trackTrending>false</trackTrending>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Hands-on Workshop</fullName>
+                    <default>false</default>
+                    <label>Hands-on Workshop</label>
+                </value>
+                <value>
+                    <fullName>Classroom Training</fullName>
+                    <default>false</default>
+                    <label>Classroom Training</label>
+                </value>
+                <value>
+                    <fullName>Bootcamp</fullName>
+                    <default>false</default>
+                    <label>Bootcamp</label>
+                </value>
+                <value>
+                    <fullName>Group Activity</fullName>
+                    <default>false</default>
+                    <label>Group Activity</label>
+                </value>
+                <value>
+                    <fullName>Live Webinar</fullName>
+                    <default>false</default>
+                    <label>Live Webinar</label>
+                </value>
+                <value>
+                    <fullName>Recorded Webinar</fullName>
+                    <default>false</default>
+                    <label>Recorded Webinar</label>
+                </value>
+                <value>
+                    <fullName>Expert Talk</fullName>
+                    <default>false</default>
+                    <label>Expert Talk</label>
+                </value>
+                <value>
+                    <fullName>Product Demo</fullName>
+                    <default>false</default>
+                    <label>Product Demo</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Session_End_Date__c</fullName>
+        <description>Session End
+
+Date</description>
+        <externalId>false</externalId>
+        <label>Session End  Date</label>
+        <required>false</required>
+        <trackTrending>false</trackTrending>
+        <type>Date</type>
+    </fields>
+    <fields>
+        <fullName>Session_Start_Date__c</fullName>
+        <description>StartDate of Session</description>
+        <externalId>false</externalId>
+        <label>Session Start  Date</label>
+        <required>false</required>
+        <trackTrending>false</trackTrending>
+        <type>Date</type>
+    </fields>
+    <fields>
+        <fullName>Stage__c</fullName>
+        <description>na</description>
+        <externalId>false</externalId>
+        <label>Stage</label>
+        <required>false</required>
+        <trackTrending>false</trackTrending>
+        <type>Picklist</type>
+        <valueSet>
+            <valueSetDefinition>
+                <sorted>false</sorted>
+                <value>
+                    <fullName>Planned</fullName>
+                    <default>false</default>
+                    <label>Planned</label>
+                </value>
+                <value>
+                    <fullName>Registration Open</fullName>
+                    <default>false</default>
+                    <label>Registration Open</label>
+                </value>
+                <value>
+                    <fullName>Ongoing</fullName>
+                    <default>false</default>
+                    <label>Ongoing</label>
+                </value>
+                <value>
+                    <fullName>Completed</fullName>
+                    <default>false</default>
+                    <label>Completed</label>
+                </value>
+                <value>
+                    <fullName>Feedback</fullName>
+                    <default>false</default>
+                    <label>Feedback</label>
+                </value>
+            </valueSetDefinition>
+        </valueSet>
+    </fields>
+    <fields>
+        <fullName>Total_Attendee__c</fullName>
+        <description>Count of Total Attendee related to session</description>
+        <externalId>false</externalId>
+        <label>Total Attendee</label>
+        <summaryForeignKey>Attendee__c.Training_Session__c</summaryForeignKey>
+        <summaryOperation>count</summaryOperation>
+        <trackTrending>false</trackTrending>
+        <type>Summary</type>
+    </fields>
+    <fields>
+        <fullName>Trainer__c</fullName>
+        <deleteConstraint>SetNull</deleteConstraint>
+        <description>To assign a trainer for every session.</description>
+        <externalId>false</externalId>
+        <label>Trainer Name</label>
+        <referenceTo>Trainer__c</referenceTo>
+        <relationshipLabel>Training Sessions</relationshipLabel>
+        <relationshipName>Training_Sessions</relationshipName>
+        <required>false</required>
+        <trackTrending>false</trackTrending>
+        <type>Lookup</type>
+    </fields>
+    <fields>
+        <fullName>Webinar_Link__c</fullName>
+        <description>If session is online then link of the session</description>
+        <externalId>false</externalId>
+        <label>Webinar Link</label>
+        <required>false</required>
+        <trackTrending>false</trackTrending>
+        <type>Url</type>
+    </fields>
+    <label>Training Session</label>
+    <listViews>
+        <fullName>All</fullName>
+        <filterScope>Everything</filterScope>
+        <label>All</label>
+    </listViews>
+    <nameField>
+        <label>Training Session Name</label>
+        <type>Text</type>
+    </nameField>
+    <pluralLabel>Training Sessions</pluralLabel>
+    <recordTypes>
+        <fullName>Training_Session_record</fullName>
+        <active>true</active>
+        <description>about assnmt 3</description>
+        <label>Training Session record</label>
+        <picklistValues>
+            <picklist>Session_Category__c</picklist>
+            <values>
+                <fullName>Bootcamp</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Classroom Training</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Expert Talk</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Group Activity</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Hands-on Workshop</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Live Webinar</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Product Demo</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Recorded Webinar</fullName>
+                <default>false</default>
+            </values>
+        </picklistValues>
+        <picklistValues>
+            <picklist>Stage__c</picklist>
+            <values>
+                <fullName>Completed</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Feedback</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Ongoing</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Planned</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Registration Open</fullName>
+                <default>false</default>
+            </values>
+        </picklistValues>
+    </recordTypes>
+    <recordTypes>
+        <fullName>Webinar</fullName>
+        <active>true</active>
+        <label>Webinar</label>
+        <picklistValues>
+            <picklist>Session_Category__c</picklist>
+            <values>
+                <fullName>Expert Talk</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Live Webinar</fullName>
+                <default>true</default>
+            </values>
+            <values>
+                <fullName>Product Demo</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Recorded Webinar</fullName>
+                <default>false</default>
+            </values>
+        </picklistValues>
+        <picklistValues>
+            <picklist>Stage__c</picklist>
+            <values>
+                <fullName>Completed</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Feedback</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Ongoing</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Planned</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Registration Open</fullName>
+                <default>false</default>
+            </values>
+        </picklistValues>
+    </recordTypes>
+    <recordTypes>
+        <fullName>Workshop</fullName>
+        <active>true</active>
+        <label>Workshop</label>
+        <picklistValues>
+            <picklist>Session_Category__c</picklist>
+            <values>
+                <fullName>Bootcamp</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Classroom Training</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Group Activity</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Hands-on Workshop</fullName>
+                <default>false</default>
+            </values>
+        </picklistValues>
+        <picklistValues>
+            <picklist>Stage__c</picklist>
+            <values>
+                <fullName>Completed</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Feedback</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Ongoing</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Planned</fullName>
+                <default>false</default>
+            </values>
+            <values>
+                <fullName>Registration Open</fullName>
+                <default>false</default>
+            </values>
+        </picklistValues>
+    </recordTypes>
+    <searchLayouts/>
+    <sharingModel>Private</sharingModel>
+    <validationRules>
+        <fullName>SessionDateValidator</fullName>
+        <active>true</active>
+        <description>It validate that session start date is less then session end date</description>
+        <errorConditionFormula>Session_End_Date__c &lt; Session_Start_Date__c</errorConditionFormula>
+        <errorDisplayField>Session_End_Date__c</errorDisplayField>
+        <errorMessage>End Date cannot be earlier than Start Date.</errorMessage>
+    </validationRules>
+    <visibility>Public</visibility>
+</CustomObject>
